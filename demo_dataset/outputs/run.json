@@ -1,0 +1,6 @@
+{
+  "input": "/home/yseas/lab-data-workflow-workshop/demo_dataset/data/input.csv",
+  "output": "/home/yseas/lab-data-workflow-workshop/demo_dataset/outputs/processed.csv",
+  "seed": 42,
+  "timestamp": "2025-09-22T21:15:22.926112Z"
+}

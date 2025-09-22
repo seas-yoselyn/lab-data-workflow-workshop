@@ -3,18 +3,17 @@
 # and then `source setup/datalad_config.sh`.
 # Do NOT commit it--root .gitignore configured to ignore that filename so should be safe[ish] from commit).
 
-export AWS_ACCESS_KEY_ID="YOUR_KEY_ID"                                  # from output of `openstack ec2 credentials create`, or provided by Arbutus project admininstrator
-export AWS_SECRET_ACCESS_KEY="YOUR_SECRET_KEY"                          # from output of `openstack ec2 credentials create`, or provided by Arbutus project admininstrator
-export AWS_DEFAULT_REGION="ca-west-1"                                   # do not modify this unless you are sure that you know what you are doing
-export S3_ENDPOINT_URL="https://object-arbutus.cloud.computecanada.ca"  # do not modify this unless you are sure that you know what you are doing
-export S3_BUCKET_NAME="UNIQUE_BUCKET_NAME"                              # bucket name must be unique within endpoint namespace
-# export GITHUB_ORGANIZATION="YOUR_GITHUB_ORGANIZATION"                 # do not set this if you forked into your personal GitHub account
-export GITHUB_REPO_NAME_LOCAL="UNIQUE_REPO_NAME"                        # repo name must be unique within the GitHub organization namespace
-export GITHUB_REPO_NAME_S3="UNIQUE_REPO_NAME"                           # repo name must be unique within the GitHub organization namespace
-export GITHUB_REPO_NAME_GIN="UNIQUE_REPO_NAME"                          # repo name must be unique within the GitHub organization namespace
-export DATALAD_GITHUB_TOKEN="YOUR_GITHUB_PAT"                           # GitHub account > Settings > Developer Settings > Personal Access Tokens
-export DATALAD_GIN_PAT="YOUR_GIN_PAT"                                   # GIN account > Settings > Applications
-export GIN_USERNAME="YOUR_GIN_USERNAME"                                 # Your GIN user name
+export AWS_ACCESS_KEY_ID="5d202b7b56814ba6b2242925b7cfb8dd"         
+export AWS_SECRET_ACCESS_KEY="3f548bf4bd91455cb367505721ef5b5d"
+export AWS_DEFAULT_REGION="ca-west-1"
+export S3_ENDPOINT_URL="https://object-arbutus.cloud.computecanada.ca"
+export S3_BUCKET_NAME="ubc-fresh-workshop20250922-gep-demo-dataset"                              
+export GITHUB_REPO_NAME_LOCAL="workshop20250922-gep-demo-dataset-local"
+export GITHUB_REPO_NAME_S3="workshop20250922-gep-demo-dataset-s3"
+export GITHUB_REPO_NAME_GIN="workshop20250922-gep-demo-dataset-gin"
+export DATALAD_GITHUB_TOKEN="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"
+export DATALAD_GIN_PAT=""
+export GIN_USERNAME="seas-yoselyn"
 
 # For awscli and libraries honoring AWS_* variables:
 export AWS_EC2_METADATA_DISABLED=true
